@@ -53,7 +53,7 @@ _The table and the cards above refresh automatically from the GitHub API._
 ## ✦ Contribution dunes
 
 <div align="center">
-<img src="./assets/dunes.svg?v=753d48a1a3e6" alt="Contribution graph over the last 12 months" width="100%">
+<img src="./assets/dunes.svg?v=33dc730199b9" alt="Contribution graph over the last 12 months" width="100%">
 </div>
 
 <img src="./assets/divider.svg" alt="" width="100%">
@@ -146,8 +146,8 @@ A responsive, interactive web application that simplifies booking movie tickets.
 <!--REPOS:START-->
 | Repository | Description | Live | Language | ★ | Forks | Last push |
 | :-- | :-- | :-- | :-- | :-: | :-: | :-- |
-| [**UniSpace-Smart-Crowd-Prediction**](https://github.com/AmlanShanker/UniSpace-Smart-Crowd-Prediction) | README designed for GitHub: clickable navigation, expandable walkthroughs, and a Mermaid architecture diagram. | [Open ↗](https://img.shields.io/badge/🚀_Open-Live_Dashboard-7c5ce7?style=for-the-badge) | Python | 0 | 0 | Nov 2026 |
 | [**AmlanShanker**](https://github.com/AmlanShanker/AmlanShanker) | I'm a full stack developer working across the MERN stack, AI-powered applications, and Android with Kotlin. I build practical, finished software rather than throwaway demos. | [Open ↗](https://amlanshanker.github.io/Portfolio/) | Python | 0 | 0 | Nov 2026 |
+| [**UniSpace-Smart-Crowd-Prediction**](https://github.com/AmlanShanker/UniSpace-Smart-Crowd-Prediction) | README designed for GitHub: clickable navigation, expandable walkthroughs, and a Mermaid architecture diagram. | [Open ↗](https://img.shields.io/badge/🚀_Open-Live_Dashboard-7c5ce7?style=for-the-badge) | Python | 0 | 0 | Nov 2026 |
 | [**Autonomous-Universal-Research-Agent---AURA**](https://github.com/AmlanShanker/Autonomous-Universal-Research-Agent---AURA) | After installing the project, the `aura` command can start the API or background worker The worker requires the configured persistent MongoDB backend. The API defaults to local development settings unless deployment... | — | Python | 0 | 0 | Nov 2026 |
 | [**CINESCOPE-Movies-Entertainment-Intelligence-Platform**](https://github.com/AmlanShanker/CINESCOPE-Movies-Entertainment-Intelligence-Platform) | An interactive movie catalogue and intelligence dashboard built with Python, Streamlit, SQLite, Plotly and TMDB. CineScope brings curated movie collections together in one place. | [Open ↗](https://cinescope-amlanshanker.streamlit.app/") | Python | 0 | 0 | Nov 2026 |
 | [**SaathiCare_Hackathon**](https://github.com/AmlanShanker/SaathiCare_Hackathon) | SaathiCare is a hackathon prototype for an elderly person, their family and a caretaker to coordinate medication schedules, appointments, check-ins and care alerts. These are demo credentials only. | [Open ↗](https://saathicare-five.vercel.app/) | JavaScript | 0 | 0 | Nov 2026 |
