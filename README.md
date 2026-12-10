@@ -27,7 +27,7 @@ Right now I'm going deeper into full-stack architecture and AI-powered apps, wit
 ## ✦ Account at a glance
 
 <div align="center">
-<img src="./assets/stats.svg?v=37d232886429" alt="GitHub statistics" width="100%">
+<img src="./assets/stats.svg?v=5b561c9928eb" alt="GitHub statistics" width="100%">
 </div>
 
 <!--FACTS:START-->
@@ -38,12 +38,12 @@ Right now I'm going deeper into full-stack architecture and AI-powered apps, wit
 | Location | Bengaluru |
 | Website | https://amlanshanker.github.io/Portfolio/ |
 | Joined GitHub | May 2024 |
-| Public repositories | 28 |
+| Public repositories | 29 |
 | Followers | 1 |
 | Following | 0 |
 | Starred repositories | 9 |
 | Stars earned | 8 |
-| Contributions (12 months) | 1,026 |
+| Contributions (12 months) | 1,031 |
 <!--FACTS:END-->
 
 _The table and the cards above refresh automatically from the GitHub API._
@@ -53,7 +53,7 @@ _The table and the cards above refresh automatically from the GitHub API._
 ## ✦ Contribution dunes
 
 <div align="center">
-<img src="./assets/dunes.svg?v=229ff4c2e119" alt="Contribution graph over the last 12 months" width="100%">
+<img src="./assets/dunes.svg?v=7048d4c0fdbc" alt="Contribution graph over the last 12 months" width="100%">
 </div>
 
 <img src="./assets/divider.svg" alt="" width="100%">
@@ -146,6 +146,7 @@ A responsive, interactive web application that simplifies booking movie tickets.
 <!--REPOS:START-->
 | Repository | Description | Live | Language | ★ | Forks | Last push |
 | :-- | :-- | :-- | :-- | :-: | :-: | :-- |
+| [**Python_ETE**](https://github.com/AmlanShanker/Python_ETE) | A Streamlit dashboard for exploring student results, comparing groups, and managing student records. It uses Pandas and NumPy for data processing, Matplotlib for charts, and SQLite for CRUD operations. | [Open ↗](https://amlan-shanker-dashboard.streamlit.app/) | Python | 0 | 0 | Dec 2026 |
 | [**AmlanShanker**](https://github.com/AmlanShanker/AmlanShanker) | I'm a full stack developer working across the MERN stack, AI-powered applications, and Android with Kotlin. I build practical, finished software rather than throwaway demos. | [Open ↗](https://amlanshanker.github.io/Portfolio/) | Python | 0 | 0 | Dec 2026 |
 | [**UniSpace-Smart-Crowd-Prediction**](https://github.com/AmlanShanker/UniSpace-Smart-Crowd-Prediction) | README designed for GitHub: clickable navigation, expandable walkthroughs, and a Mermaid architecture diagram. | [Open ↗](https://img.shields.io/badge/🚀_Open-Live_Dashboard-7c5ce7?style=for-the-badge) | Python | 0 | 0 | Dec 2026 |
 | [**Autonomous-Universal-Research-Agent---AURA**](https://github.com/AmlanShanker/Autonomous-Universal-Research-Agent---AURA) | After installing the project, the `aura` command can start the API or background worker The worker requires the configured persistent MongoDB backend. The API defaults to local development settings unless deployment... | [Open ↗](https://autonomous-universal-research-agent.vercel.app) | Python | 0 | 0 | Dec 2026 |
